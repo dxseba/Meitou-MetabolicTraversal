@@ -1,0 +1,34 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Metabolic hunger"
+msgstr "Метаболический голод"
+
+msgid "Port option: hunger drain follows how hard a character moves."
+msgstr "Портовый вариант: утечка голода следует за тем, как тяжело двигается персонаж."
+
+msgid "Idle hunger rate"
+msgstr "Скорость роста голода в покое"
+
+msgid "idle_hunger_rate: the hunger multiplier at rest (1 = vanilla)."
+msgstr "idle_hunger_rate: умножитель голода в состоянии покоя (1 = ваниль)."
+
+msgid "Max movement penalty"
+msgstr "Макса штрафа за движение"
+
+msgid "max_movement_penalty: added to the multiplier at full speed."
+msgstr "max_movement_penalty: добавляется к множителю на полной скорости."
+
+msgid "Metabolic curve"
+msgstr "Метаболическая кривая"
+
+msgid "metabolic_curve: exponent of the effort; higher keeps walking cheap and makes sprinting costly."
+msgstr "Метаболическая кривая: показатель усилия; выше продолжает идти дешево и делает спринт дорогостоящим."
+
+msgid "Player characters only"
+msgstr "Игровые персонажи только"
+
+msgid "Port option. On: only player characters (the original: everyone)."
+msgstr "Портовый вариант. На: только игровые персонажи (оригинал: все)."

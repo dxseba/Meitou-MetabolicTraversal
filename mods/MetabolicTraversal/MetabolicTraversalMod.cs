@@ -16,6 +16,7 @@ public sealed class MetabolicTraversalMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new MetabolicSettings();
         if (ConfigPath(context) is { } path) settings.Read(path, context.Log);
         context.AddSettings(settings);
